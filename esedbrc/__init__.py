@@ -1,3 +1,3 @@
 """Extensible Storage Engine (ESE) Database resources (esedbrc)."""
 
-__version__ = "20261213"
+__version__ = "20261231"
